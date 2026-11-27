@@ -39,6 +39,11 @@ Default dev URL: `http://localhost:5173` (or the Vite-assigned port).
 - `bun run lint` - ESLint
 - `bun run preview` - preview production build
 - `bun run serve` - Netlify local runtime
+- `bun run fmt` - Prettier
+- `bun run deploy` / `bun run deploy:prod` - build and deploy to Netlify (draft / production)
+
+`bun run build` also runs `scripts/fix-netlify-edge.mjs` on the Netlify Edge output. Response headers are in
+`public/_headers` and Netlify settings in `netlify.toml`.
 
 ## Content System
 
